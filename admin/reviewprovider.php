@@ -34,10 +34,10 @@ $officer_name = $_SESSION['user_name'] ?? 'Officer';
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Review: <?= htmlspecialchars($p['org_name']) ?> - EduSkill EMS</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="../assets/css/style.css"/>
+  <link rel="stylesheet" href="../assets/css/Pramisha_Sandesh.css"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 </head>
-<script src="../assets/js/script.js"></script>
+<script src="../assets/js/Pramisha_Sandesh.js"></script>
 <body class="text-slate-700">
 
 <!-- Sidebar -->

@@ -130,8 +130,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
   <title>Settings - EduSkill EMS</title>
   <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
-  <link rel="stylesheet" href="../assets/css/style.css"/>
-  <script src="../assets/js/script.js" defer></script>
+  <link rel="stylesheet" href="../assets/css/Pramisha_Sandesh.css"/>
+  <script src="../assets/js/Pramisha_Sandesh.js" defer></script>
 </head>
 <body style="font-family:Inter,sans-serif">
 

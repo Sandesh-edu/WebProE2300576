@@ -25,7 +25,7 @@ if (isLoggedIn()) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Login - EduSkill EMS</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/Pramisha_Sandesh.css">
 
 
   <script>
@@ -35,7 +35,7 @@ if (isLoggedIn()) {
     };
   </script>
 </head>
-<script src="../assets/js/script.js"></script>
+<script src="../assets/js/Pramisha_Sandesh.js"></script>
 <body class="bg-gray-50 min-h-screen flex items-center justify-center px-4 py-12" style="font-family:Inter,sans-serif">
 
   <div class="fixed inset-0 overflow-hidden pointer-events-none">
